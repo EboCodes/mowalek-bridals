@@ -198,3 +198,12 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02e
 .wa:active { transform: scale(0.94); }
 .wa svg { width: 24px; height: 24px; }
 @media (max-width: 860px) { .bar nav a:not(.wa) { display: none; } }
+/* Footer v3: an invitation card on the coral field */
+.end-invite { text-align: center; }
+.invite { background: var(--hall); color: var(--green); max-width: 520px; margin: 0 auto 40px; padding: clamp(36px, 5vw, 56px) 28px; border-radius: 24px; }
+.invite .beads { justify-content: center; margin-bottom: 16px; }
+.invite .end-sign { color: var(--green); }
+.invite .end-sub { color: var(--green-soft); }
+.invite .end-contact { line-height: 1.9; margin-bottom: 0 !important; }
+.invite a { color: var(--green); }
+.end-invite .credits, .end-invite > p { max-width: 70ch; margin-left: auto; margin-right: auto; }
