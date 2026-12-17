@@ -186,3 +186,15 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02e
   .enquire { grid-template-columns: 1fr; }
   .form { grid-template-columns: 1fr; }
 }
+
+/* Header v2: stacked lockup with a strand of coral beads */
+.lockup { display: grid; grid-template-columns: auto; line-height: 0.95; font-size: 22px; }
+.lockup-2 { font-style: italic; font-weight: 400; padding-left: 26px; }
+.beads { display: flex; gap: 3px; margin: 3px 0 2px 2px; }
+.beads i { width: 6px; height: 6px; border-radius: 50%; background: var(--coral); }
+.beads i:nth-child(even) { background: var(--coral-deep); }
+.wa { width: 46px; height: 46px; border-radius: 50%; background: var(--coral); color: #fff !important; display: inline-flex !important; align-items: center; justify-content: center; transition: transform 160ms var(--ease-out), background 160ms ease; }
+.wa:hover { background: var(--coral-deep); }
+.wa:active { transform: scale(0.94); }
+.wa svg { width: 24px; height: 24px; }
+@media (max-width: 860px) { .bar nav a:not(.wa) { display: none; } }
