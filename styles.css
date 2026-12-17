@@ -155,7 +155,10 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02e
 
 /* Footer */
 .end { background: var(--coral); color: #fff; padding: clamp(48px, 7vw, 96px) var(--gutter) var(--gutter); }
-.end-mark { font: 600 clamp(80px, 21vw, 360px)/0.8 var(--serif); letter-spacing: -0.04em; margin-bottom: 40px; }
+.end-sign { font: 600 clamp(40px, 5vw, 72px)/1 var(--serif); letter-spacing: -0.02em; }
+.end-sub { font-size: 20px !important; margin: 10px 0 18px; }
+.end-contact { font-size: 17px !important; font-weight: 500; margin-bottom: 28px; }
+.end-contact a { text-underline-offset: 4px; }
 .end p { font-size: 15px; max-width: 90ch; }
 .credits { margin-bottom: 12px; opacity: 0.9; }
 
